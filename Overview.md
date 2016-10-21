@@ -78,7 +78,7 @@ BuilderMapping<TestBase> testBaseBuilderMapping = new BuilderMapping<TestBase>()
 
 # BasicXue
 
-Know that you have your tags, attributes and buildermapping, you just have to create an instance of `BasicXue` and setting it up.
+Now that you have your tags, attributes and buildermapping, you just have to create an instance of `BasicXue` and setting it up.
 
 ### Example
 
