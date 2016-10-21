@@ -61,7 +61,7 @@ The method `getName()` obv. defines the name of the tag (the name you **have** t
 
 # Mapping
 
-So now you have a great defined tag with several great attributes. You just have to tell the system which tag definitions it should use. This can be done with implementing `BuilderMapping` (I have to change the class name 😄 ). Implementing it is pretty straight forward:
+So now you have a great defined tag with several great attributes. You just have to tell the system which tag definitions it should use. This can be done with implementing `BuilderMapping` (I have to change the name 😄 ). Implementing it is pretty straight forward:
 
 ### Example
 
