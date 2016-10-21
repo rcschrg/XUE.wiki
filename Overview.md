@@ -89,4 +89,5 @@ xue.addMappingUnsafe(ElementsTagGroupHandler.class, bm);
 ```
 
 Now you just have to call `xue.load()` and you have successfully loaded your xml. Then you can just retrieve your object with the method `xue.getElementByName(yourObjectName)`.
+
 Of course the system provides much more features, but these will be described on other wiki pages.
