@@ -61,14 +61,14 @@ The method `getName()` obv. defines the name of the tag (the name you **have** t
 
 # Mapping
 
-So now you have a great defined tag with several great attributes. You just have to tell the system which tag definitions it should use. This can be done with implementing `BuilderMapping` (I have to change the name 😄 ). Implementing it is pretty straight forward:
+So now you have a great defined tag with several great attributes. You just have to tell the system which tag definitions it should use. This can be done with implementing `TagMapping`. Implementing it is pretty straight forward:
 
 ### Example
 
 ```java
-BuilderMapping<TestBase> testBaseBuilderMapping = new BuilderMapping<TestBase>() {
+TagMapping<TestBase> testBaseBuilderMapping = new TagMapping<TestBase>() {
     @Override
-    public XueTag<? extends TestBase> createBuilder(String name) {
+    public XueTag<? extends TestBase> createTag(String name) {
         if ("TestBase".equals(name))
             return new TestBaseTag();
         return null; //don't do this in your code :)
