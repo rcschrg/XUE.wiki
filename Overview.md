@@ -71,7 +71,7 @@ TagMapping<TestBase> testBaseBuilderMapping = new TagMapping<TestBase>() {
     public XueTag<? extends TestBase> createTag(String name) {
         if ("TestBase".equals(name))
             return new TestBaseTag();
-        return null; //don't do this in your code :)
+        return null;
     }
 };
 ```
