@@ -66,7 +66,7 @@ So now you have a great defined tag with several great attributes. You just have
 ### Example
 
 ```java
-TagMapping<TestBase> testBaseBuilderMapping = new TagMapping<TestBase>() {
+TagMapping<TestBase> testBaseTagMapping = new TagMapping<TestBase>() {
     @Override
     public XueTag<? extends TestBase> createTag(String name) {
         if ("TestBase".equals(name))
@@ -83,9 +83,9 @@ Now that you have your tags, attributes and buildermapping, you just have to cre
 ### Example
 
 ```java
-BuilderMapping<TestBase> bm = new TestBaseBuilderMapping();
+TagMapping<TestBase> tm = new TestBaseTagMapping();
 BasicXue xue = new BasicXue(yourXmlAsInputStream);
-xue.addMappingUnsafe(ElementsTagGroupHandler.class, bm);
+xue.addMappingUnsafe(ElementsTagGroupHandler.class, tm);
 ```
 
 Now you just have to call `xue.load()` and you have successfully loaded your xml. Then you can just retrieve your object with the method `xue.getElementByName(yourObjectName)`.
