@@ -1,6 +1,6 @@
 # Tags
 
-The first thing you want to do is to define what tags and attributes you need. To define a tag you can simply inherit from the class `XueAbstractElementTag`. Then you have to define a list of attributes and attribute-groups (later more on this) , which class should get instantiated when the tag appears and the way the object should be constructed.
+The first thing you want to do is to define what tags and attributes you need. To define a tag you can simply inherit from the class `XueAbstractElementTag`. Then you have to define a list of attributes, a list of attribute-groups (later more on this), the class you want to instantiate from the tag and the way the object should be constructed.
 
 ### Example
 
